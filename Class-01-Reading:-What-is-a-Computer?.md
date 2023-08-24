@@ -1,3 +1,4 @@
+This topic of spy chip's or microchips matters as it relates to what I am learning is this module because these chips are part of the hardware that are essential to our digital infrastructure.
 1. How is a hardware hack different than a software hack?
     * With a software hack, you can hack through software. But with a hardware hack, attackers have to be onsite and need physical access to the device to execute the hack.
 1. What are the two ways for spies to alter a computer’s hardware?
