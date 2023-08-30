@@ -10,7 +10,8 @@
 
 1.  Think about others with a background similar to yours. How would you explain to them the key parts of a computer, in a way they’d best connect with?
     * I would say the cpu is the brains of the pc. 
-    * RAM is like a desk where the computer can put things it needs to remember for a little while.  
+    * RAM is like a desk where the computer can put things it needs to remember for a little while. 
+    * Storage of a computer holds the information a user wants stored.
     * The motherboard is the body for the computer with the important parts on it.
     * The power supply gives power to the computer like a battery charger.
     * The case fans keeps hot air from building up or lingering in the case and to keep the components cool.
