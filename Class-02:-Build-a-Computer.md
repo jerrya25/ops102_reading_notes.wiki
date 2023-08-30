@@ -1,3 +1,5 @@
+When you build a computer, you gain a deep understanding of its components, connections, and how they interact. This knowledge can be useful in identifying hardware-based vulnerabilities or threats. For example, you might understand how physical access to a computer can potentially compromise its security, leading to better practices for securing physical devices.
+
 1.  Which is better in a CPU, more cores or higher speed? Under which circumstances is that true? How many CPU cores does a computer need?
     * The faster the speed of the CPU, faster it can porcess data. But many apps will benefit having more cores to improve performance.
 
