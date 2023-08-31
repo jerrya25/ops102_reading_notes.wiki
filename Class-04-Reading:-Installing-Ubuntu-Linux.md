@@ -11,12 +11,10 @@ Ubuntu is important for cybersecurity due to its robust security features, regul
 1. How do I install software from the command line?
     * You can open the command line by 
       Pressing Ctrl + Alt + T: This keyboard shortcut will open a terminal window.
-OR
-
+      OR
       Search for "Terminal": Use the search function in the applications menu and type "Terminal". Click on the Terminal application to open it.
-OR
-
+      OR
       Right-click on the Desktop: Choose "Open in Terminal".
       Any of these methods will open a command line terminal where you can enter commands and interact with the system using the command line interface.
      
-    On the command line type "sudo apt install <package-name>" replace "package-name' with the software name you are trying to install.
+      On the command line type "sudo apt install <package-name>" replace "package-name' with the software name you are trying to install.
