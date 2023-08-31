@@ -9,4 +9,14 @@ Ubuntu is important for cybersecurity due to its robust security features, regul
     * The Ubuntu GNOME Shell is a desktop environment for Ubuntu that uses the GNOME Shell interface, providing a user-friendly and visually appealing 
       interface for navigating and interacting with the operating system.
 1. How do I install software from the command line?
-    *
+    * You can open the command line by 
+      Pressing Ctrl + Alt + T: This keyboard shortcut will open a terminal window.
+OR
+
+      Search for "Terminal": Use the search function in the applications menu and type "Terminal". Click on the Terminal application to open it.
+OR
+
+      Right-click on the Desktop: Choose "Open in Terminal".
+      Any of these methods will open a command line terminal where you can enter commands and interact with the system using the command line interface.
+     
+    On the command line type "sudo apt install <package-name>" replace "package-name' with the software name you are trying to install.
