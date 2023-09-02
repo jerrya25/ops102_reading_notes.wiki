@@ -1,3 +1,6 @@
+
+SSH and RDP are important for cybersecurity because they provide secure methods for remote access and administration of systems, helping to mitigate various security risks.
+
 [SSH Protocol]
 
 1. What is the Secure Shell (SSH) Protocol?
